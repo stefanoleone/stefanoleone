@@ -1,6 +1,12 @@
-# Stefano Leone
+# Ciao, I’m Stefano 👋
 
-I'm an AI product manager and former software engineer based in Zurich. At Input Output, I lead product strategy for tools that help Cardano developers build and test smart contracts. I also build AI products myself, including Legal Intelligence for Swiss law firms.
+I’m an AI product manager based in Zurich. I started my career as a software engineer, and I still write code. At Input Output, I lead product strategy for Cardano developer tools. I also built Granid, an AI product for Swiss law firms.
+
+## AI for Product Pioneers
+
+I write a newsletter for product managers who want to use AI in their own work. If you’re coming from GitHub, a good place to start is the issue where I show how I use Claude Code to build software and a second model to review my pull requests.
+
+[Read the Claude Code issue](https://www.linkedin.com/pulse/1-pm-full-team-output-how-i-built-my-development-system-stefano-leone-sxmse) · [Browse the newsletter and subscribe on LinkedIn](https://www.linkedin.com/newsletters/7058015512634511361)
 
 ## Selected work
 
@@ -16,4 +22,4 @@ I publish skills for two tasks I encounter in my own work.
 
 [Browse the skills and installation guide](https://github.com/stefanoleone/claude-code-skills)
 
-[LinkedIn](https://www.linkedin.com/in/stefanoleone) · [Personal website](https://allthingsblockchain.tech) · [AI for Product Pioneers newsletter](https://bit.ly/AI4ProductPioneers)
+[LinkedIn](https://www.linkedin.com/in/stefanoleone) · [Personal website](https://allthingsblockchain.tech)
